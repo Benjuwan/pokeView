@@ -12,21 +12,22 @@
 ![pokeview-2](https://github.com/Benjuwan/pokeView/assets/90702379/aff69e70-fc23-491e-816f-d6c492deb732)
 
 ## 技術構成
-- @tailwindcss/vite@4.3.3
+- @eslint-react/eslint-plugin@5.30.7
+- @eslint/js@10.0.1
+- @tailwindcss/vite@4.3.5
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
-- @typescript-eslint/eslint-plugin@8.72.1
-- @typescript-eslint/parser@8.72.1
-- @vitejs/plugin-react@6.1.2
+- @types/react@19.3.3
+- @vitejs/plugin-react@6.3.0
 - eslint-plugin-react-hooks@7.1.1
-- eslint-plugin-react-refresh@0.5.7
-- eslint-plugin-react@7.37.5
-- eslint@9.39.5
+- eslint-plugin-react-refresh@0.5.8
+- eslint@10.16.0
+- globals@17.14.0
 - react-dom@19.3.1
 - react@19.3.1
-- tailwindcss@4.3.3
+- tailwindcss@4.3.5
+- typescript-eslint@8.74.0
 - typescript@6.0.3
-- vite@8.3.5
+- vite@8.4.0
 
 ## 参照情報
 [https://qiita.com/hato_code/items/e75f215ef2d5191341dc#](https://qiita.com/hato_code/items/e75f215ef2d5191341dc#)
